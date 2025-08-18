@@ -9,7 +9,7 @@ Projects:<br>
 
 ...<br>
 
-Back-end development: Node.js, PHP, Laravel<br>
+Back-end development: Node.js, PHP, Laravel, Java<br>
 Front-end development: HTML, CSS, JavaScript, PHP, bootstrap.<br>
 Database management: MySQL.<br>
 Additional skills: ...<br>
