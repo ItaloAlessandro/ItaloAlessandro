@@ -65,6 +65,7 @@ My main focus is on **REST APIs**, **back-end architecture**, and **cloud-based 
 
 | Project | Description | Stack |
 |---|---|---|
+| [**StockFlow API**](https://github.com/ItaloAlessandro/stockflow-api) | Inventory management API with an auditable stock ledger, concurrency-safe updates, Docker and CI | Java 21, Spring Boot 4, PostgreSQL, Flyway, Docker |
 | [**SD**](https://github.com/ItaloAlessandro/SD) | REST API with automated tests and a CI pipeline on GitHub Actions | Java 17, Spring Boot 3.5, JUnit 5 |
 | [**Salary Dashboard**](https://github.com/ItaloAlessandro/imersao-dados-python-alura) | Interactive dashboard analyzing salaries in the data field | Python, Pandas, Streamlit, Plotly |
 | [**AcquaTech**](https://github.com/ItaloAlessandro/projeto-acquatech) | Institutional website built for a university innovation project | HTML, CSS |
